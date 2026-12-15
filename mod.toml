@@ -1,0 +1,6 @@
+id = "texture-remaster-xbox"
+name = "Gladius Texture Remaster Xbox"
+version = "0.3.1"
+game = "4C410008"
+category = "Visuals"
+description = "Xbox port of the Gladius Texture Remaster Project. Every reliably matched texture is included at up to 4x the Xbox resolution, scaled to fit the disc."
